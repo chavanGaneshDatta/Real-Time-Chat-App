@@ -51,12 +51,12 @@ project-root/
 2. Client connects to the Socket.IO server.
 3. Messages are sent and received in real time.
 4. Connected users see messages instantly without refreshing the page.
+5. Typing indicators
+6. Online users list
 
 ## Future Improvements
 
 * Private messaging
-* Online users list
-* Typing indicators
 * Message persistence with MongoDB
 * Authentication and authorization
 * Image and file sharing
